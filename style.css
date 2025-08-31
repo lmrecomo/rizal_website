@@ -1,0 +1,128 @@
+/* Historical style */
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background-color: #fdf6e3;
+  color: #3b2f2f;
+  line-height: 1.6;
+}
+
+/* Landing / Hero Section */
+#landing {
+  background: url("images/rizal-hero.jpg") no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+#landing::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(60, 40, 30, 0.6); /* dark overlay */
+}
+
+#landing .hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 20px;
+}
+
+#landing h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+#landing p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+#landing .btn {
+  background: #d2b48c;
+  color: #3b2f2f;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+#landing .btn:hover {
+  background: #5c3d2e;
+  color: #fff;
+}
+
+/* Header */
+header {
+  background: #5c3d2e;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+header nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+header nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+
+header nav ul li a {
+  color: #fdf6e3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Sections */
+section {
+  padding: 40px 10%;
+  border-bottom: 2px solid #d2b48c;
+}
+
+section h2 {
+  color: #5c3d2e;
+  border-left: 5px solid #5c3d2e;
+  padding-left: 10px;
+}
+
+section img {
+  max-width: 400px;
+  width: 100%;
+  display: block;
+  margin: 15px auto;
+  border: 3px solid #5c3d2e;
+  border-radius: 5px;
+}
+
+blockquote {
+  font-style: italic;
+  background: #f4e1c1;
+  padding: 15px;
+  border-left: 5px solid #5c3d2e;
+  margin: 20px auto;
+  width: 80%;
+}
+
+/* Footer */
+footer {
+  background: #5c3d2e;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
